@@ -1,0 +1,723 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>VØRN — Nueva Colección SS25</title>
+  <link rel="stylesheet" href="tienda-ropa.css"/>
+</head>
+<body>
+
+  <!-- ─── ANNOUNCEMENT ─── -->
+  <div class="announcement">
+    Envío gratis en compras mayores a <span>$50</span> · Nuevos arrivals cada semana
+  </div>
+
+  <!-- ─── NAV ─── -->
+  <nav id="navbar">
+    <div class="nav-left">
+      <a href="#nuevos"     class="nav-link">Nuevos</a>
+      <a href="#destacados" class="nav-link">Colección</a>
+      <a href="#contacto"   class="nav-link">Contacto</a>
+    </div>
+
+    <a href="#" class="nav-logo">VØ<span>RN</span></a>
+
+    <div class="nav-right">
+      <button class="nav-icon" title="Buscar">🔍</button>
+      <a href="#contacto" class="nav-link" style="display:flex">Reservar</a>
+      <button class="nav-icon" title="Carrito" id="cartBtn">
+        🛍
+        <span class="cart-count" id="cartCount">0</span>
+      </button>
+      <button class="hamburger" id="hamburger" onclick="toggleMobile()">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ─── MOBILE MENU ─── -->
+  <div class="mobile-overlay" id="mobileOverlay" onclick="toggleMobile()"></div>
+  <div class="mobile-menu" id="mobileMenu">
+    <button class="mobile-close" onclick="toggleMobile()">✕</button>
+    <a href="#nuevos"     onclick="toggleMobile()">Nuevos</a>
+    <a href="#destacados" onclick="toggleMobile()">Colección</a>
+    <a href="#contacto"   onclick="toggleMobile()">Contacto</a>
+    <a href="#contacto"   class="mobile-cta" onclick="toggleMobile()">Reservar Prenda</a>
+  </div>
+
+  <!-- ─── HERO ─── -->
+  <section class="hero">
+    <div class="hero-left">
+      <div class="hero-season">Colección SS25</div>
+      <h1>
+        NUEVA
+        <span class="italic">temporada,</span>
+        NUEVA PIEL
+      </h1>
+      <p class="hero-desc">
+        Prendas diseñadas para quienes no piden permiso. Telas premium, siluetas limpias y una actitud que no se compra — solo se lleva.
+      </p>
+      <div class="hero-actions">
+        <a href="#nuevos"   class="btn-dark">Ver Colección</a>
+        <a href="#contacto" class="btn-text">Reservar pieza →</a>
+      </div>
+    </div>
+    <div class="hero-right">
+      <img
+        class="hero-img"
+        src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=1000&q=80"
+        alt="Modelo colección SS25"
+      />
+      <div class="hero-tag">
+        <span class="hero-tag-label">Destacado del momento</span>
+        <span class="hero-tag-name">Trench Oversized</span>
+        <span class="hero-tag-price">$89.00</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── CATEGORÍAS ─── -->
+  <div class="categories">
+    <a href="#" class="cat-item">
+      <img src="https://images.unsplash.com/photo-1434389677669-e08b4cac3105?w=600&q=80" alt="Mujer"/>
+      <div class="cat-label">
+        <div class="cat-name">Mujer</div>
+        <div class="cat-count">32 prendas</div>
+      </div>
+    </a>
+    <a href="#" class="cat-item">
+      <img src="https://images.unsplash.com/photo-1487744480471-9ca1bca6fb7d?w=600&q=80" alt="Hombre"/>
+      <div class="cat-label">
+        <div class="cat-name">Hombre</div>
+        <div class="cat-count">28 prendas</div>
+      </div>
+    </a>
+    
+    <a href="#" class="cat-item">
+      <img src="https://images.unsplash.com/photo-1556905055-8f358a7a47b2?w=600&q=80" alt="Sale"/>
+      <div class="cat-label">
+        <div class="cat-name">Sale</div>
+        <div class="cat-count">hasta 50% off</div>
+      </div>
+    </a>
+  </div>
+
+  <!-- ─── NUEVOS ARRIVALS ─── -->
+  <section id="nuevos">
+    <div class="sec-header reveal">
+      <div>
+        <div class="sec-eyebrow">Acaban de llegar</div>
+        <div class="sec-title">Nuevos Arrivals</div>
+      </div>
+      <a href="#" class="sec-link">Ver todos →</a>
+    </div>
+    <div class="products-grid">
+
+      <div class="product-card reveal" onclick="openModal('trench')">
+        <div class="product-img-wrap">
+          <span class="product-badge badge-new">Nuevo</span>
+          <img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?w=600&q=80" alt="Trench Oversized"/>
+          <button class="product-quick" onclick="event.stopPropagation(); openModal('trench')">Reservar por WhatsApp</button>
+          <button class="product-wishlist" onclick="event.stopPropagation()">♡</button>
+        </div>
+        <div class="product-colors">
+          <span class="color-dot" style="background:#C4A882"></span>
+          <span class="color-dot" style="background:#2E2E2E"></span>
+          <span class="color-dot" style="background:#F4F2EE"></span>
+        </div>
+        <div class="product-name">Trench Coat Oversized</div>
+        <div class="product-sub">Tela premium · Unisex</div>
+        <div class="product-price">
+          <span class="price-current">$89.00</span>
+        </div>
+      </div>
+
+      <div class="product-card reveal reveal-d1" onclick="openModal('blazer')">
+        <div class="product-img-wrap">
+          <span class="product-badge badge-new">Nuevo</span>
+          <img src="https://images.unsplash.com/photo-1509631179647-0177331693ae?w=600&q=80" alt="Blazer Structured"/>
+          <button class="product-quick" onclick="event.stopPropagation(); openModal('blazer')">Reservar por WhatsApp</button>
+          <button class="product-wishlist" onclick="event.stopPropagation()">♡</button>
+        </div>
+        <div class="product-colors">
+          <span class="color-dot" style="background:#1A1A1A"></span>
+          <span class="color-dot" style="background:#7A6B58"></span>
+        </div>
+        <div class="product-name">Blazer Structured</div>
+        <div class="product-sub">Lana italiana · Mujer</div>
+        <div class="product-price">
+          <span class="price-current">$72.00</span>
+        </div>
+      </div>
+
+      <div class="product-card reveal reveal-d2" onclick="openModal('cargo')">
+        <div class="product-img-wrap">
+          <span class="product-badge badge-sale">−30%</span>
+          <img src="https://images.unsplash.com/photo-1542272604-787c3835535d?w=600&q=80" alt="Cargo Pants"/>
+          <button class="product-quick" onclick="event.stopPropagation(); openModal('cargo')">Reservar por WhatsApp</button>
+          <button class="product-wishlist" onclick="event.stopPropagation()">♡</button>
+        </div>
+        <div class="product-colors">
+          <span class="color-dot" style="background:#4A4A3A"></span>
+          <span class="color-dot" style="background:#1A1A1A"></span>
+          <span class="color-dot" style="background:#8B7355"></span>
+        </div>
+        <div class="product-name">Cargo Pants Wide Leg</div>
+        <div class="product-sub">Algodón · Hombre / Mujer</div>
+        <div class="product-price">
+          <span class="price-current">$49.00</span>
+          <span class="price-original">$70.00</span>
+          <span class="price-off">−30%</span>
+        </div>
+      </div>
+
+      <div class="product-card reveal reveal-d3" onclick="openModal('knit')">
+        <div class="product-img-wrap">
+          <img src="https://images.unsplash.com/photo-1576566588028-4147f3842f27?w=600&q=80" alt="Knit Sweater"/>
+          <button class="product-quick" onclick="event.stopPropagation(); openModal('knit')">Reservar por WhatsApp</button>
+          <button class="product-wishlist" onclick="event.stopPropagation()">♡</button>
+        </div>
+        <div class="product-colors">
+          <span class="color-dot" style="background:#D4C5B0"></span>
+          <span class="color-dot" style="background:#8B4513"></span>
+          <span class="color-dot" style="background:#2E4A3E"></span>
+        </div>
+        <div class="product-name">Knit Sweater Cropped</div>
+        <div class="product-sub">Lana merino · Mujer</div>
+        <div class="product-price">
+          <span class="price-current">$54.00</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ─── EDITORIAL BANNER ─── -->
+  <div class="editorial">
+    <div class="editorial-img">
+      <img src="https://images.unsplash.com/photo-1469334031218-e382a71b716b?w=1000&q=80" alt="Colección editorial"/>
+    </div>
+    <div class="editorial-content">
+      <div class="editorial-eyebrow">Filosofía VØRN</div>
+      <div class="editorial-title">VESTIR<br>ES UN<br>LENGUAJE</div>
+      <p class="editorial-quote">
+        Cada prenda que usas dice algo sin que abras la boca. Diseñamos para quienes quieren que ese mensaje sea exactamente el correcto.
+      </p>
+      <a href="#destacados" class="btn-accent">Explorar Colección</a>
+    </div>
+  </div>
+
+  <!-- ─── DESTACADOS ─── -->
+  <section id="destacados">
+    <div class="sec-header reveal">
+      <div>
+        <div class="sec-eyebrow">Lo más buscado</div>
+        <div class="sec-title">Prendas Destacadas</div>
+      </div>
+      <a href="#" class="sec-link">Ver todos →</a>
+    </div>
+    <div class="products-grid">
+
+      <div class="product-card reveal" onclick="openModal('linen')">
+        <div class="product-img-wrap">
+          <span class="product-badge badge-new">Nuevo</span>
+          <img src="https://images.unsplash.com/photo-1598522325074-042db73aa4e6?w=600&q=80" alt="Linen Set"/>
+          <button class="product-quick" onclick="event.stopPropagation(); openModal('linen')">Reservar por WhatsApp</button>
+          <button class="product-wishlist" onclick="event.stopPropagation()">♡</button>
+        </div>
+        <div class="product-colors">
+          <span class="color-dot" style="background:#E8DDD0"></span>
+          <span class="color-dot" style="background:#A0937D"></span>
+        </div>
+        <div class="product-name">Linen Co-ord Set</div>
+        <div class="product-sub">Lino premium · Mujer</div>
+        <div class="product-price"><span class="price-current">$95.00</span></div>
+      </div>
+
+      <div class="product-card reveal reveal-d1" onclick="openModal('jacket')">
+        <div class="product-img-wrap">
+          <img src="https://images.unsplash.com/photo-1551028719-00167b16eac5?w=600&q=80" alt="Leather Jacket"/>
+          <button class="product-quick" onclick="event.stopPropagation(); openModal('jacket')">Reservar por WhatsApp</button>
+          <button class="product-wishlist" onclick="event.stopPropagation()">♡</button>
+        </div>
+        <div class="product-colors">
+          <span class="color-dot" style="background:#1A1A1A"></span>
+          <span class="color-dot" style="background:#5C3A1E"></span>
+        </div>
+        <div class="product-name">Leather Biker Jacket</div>
+        <div class="product-sub">Cuero genuino · Unisex</div>
+        <div class="product-price"><span class="price-current">$145.00</span></div>
+      </div>
+
+      <div class="product-card reveal reveal-d2" onclick="openModal('dress')">
+        <div class="product-img-wrap">
+          <span class="product-badge badge-sale">−20%</span>
+          <img src="https://images.unsplash.com/photo-1566206091558-7f218b696731?w=600&q=80" alt="Midi Dress"/>
+          <button class="product-quick" onclick="event.stopPropagation(); openModal('dress')">Reservar por WhatsApp</button>
+          <button class="product-wishlist" onclick="event.stopPropagation()">♡</button>
+        </div>
+        <div class="product-colors">
+          <span class="color-dot" style="background:#D4A5A5"></span>
+          <span class="color-dot" style="background:#2C2C2C"></span>
+          <span class="color-dot" style="background:#4A6741"></span>
+        </div>
+        <div class="product-name">Midi Wrap Dress</div>
+        <div class="product-sub">Viscosa fluida · Mujer</div>
+        <div class="product-price">
+          <span class="price-current">$60.00</span>
+          <span class="price-original">$75.00</span>
+          <span class="price-off">−20%</span>
+        </div>
+      </div>
+
+      <div class="product-card reveal reveal-d3" onclick="openModal('hoodie')">
+        <div class="product-img-wrap">
+          <img src="https://images.unsplash.com/photo-1556821840-3a63f15732ce?w=600&q=80" alt="Hoodie"/>
+          <button class="product-quick" onclick="event.stopPropagation(); openModal('hoodie')">Reservar por WhatsApp</button>
+          <button class="product-wishlist" onclick="event.stopPropagation()">♡</button>
+        </div>
+        <div class="product-colors">
+          <span class="color-dot" style="background:#C8C8C8"></span>
+          <span class="color-dot" style="background:#1A1A1A"></span>
+          <span class="color-dot" style="background:#8B7355"></span>
+        </div>
+        <div class="product-name">Essential Hoodie</div>
+        <div class="product-sub">Algodón 400gsm · Unisex</div>
+        <div class="product-price"><span class="price-current">$48.00</span></div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ─── FEATURES ─── -->
+  <div class="features">
+    <div class="feature">
+      <div class="feature-icon">🚚</div>
+      <div>
+        <div class="feature-title">Envío Gratis +$50</div>
+        <div class="feature-desc">A todo Panamá en 2–4 días hábiles</div>
+      </div>
+    </div>
+    <div class="feature">
+      <div class="feature-icon">↩</div>
+      <div>
+        <div class="feature-title">Devoluciones Fáciles</div>
+        <div class="feature-desc">30 días para cambios sin preguntas</div>
+      </div>
+    </div>
+    <div class="feature">
+      <div class="feature-icon">✦</div>
+      <div>
+        <div class="feature-title">Telas Premium</div>
+        <div class="feature-desc">Materiales seleccionados pieza a pieza</div>
+      </div>
+    </div>
+    <div class="feature">
+      <div class="feature-icon">💬</div>
+      <div>
+        <div class="feature-title">Atención por WhatsApp</div>
+        <div class="feature-desc">Respuesta en menos de 1 hora</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ─── CONTACTO / RESERVA ─── -->
+  <section id="contacto">
+    <div class="contact-grid">
+      <div class="contact-left reveal">
+        <div class="sec-eyebrow">¿Te interesa una pieza?</div>
+        <div class="sec-title">Reserva tu<br>Prenda</div>
+        <p>
+          No necesitas pagar en línea. Reserva por WhatsApp, confirmamos disponibilidad y tallas, y coordinamos la entrega o el retiro. Simple y sin complicaciones.
+        </p>
+        <div class="contact-steps">
+          <div class="step">
+            <div class="step-num">1</div>
+            <div>
+              <div class="step-title">Llena el formulario</div>
+              <div class="step-desc">Indica qué prenda quieres, tu talla y color preferido.</div>
+            </div>
+          </div>
+          <div class="step">
+            <div class="step-num">2</div>
+            <div>
+              <div class="step-title">Te contactamos por WhatsApp</div>
+              <div class="step-desc">Confirmamos disponibilidad y te enviamos fotos adicionales si las necesitas.</div>
+            </div>
+          </div>
+          <div class="step">
+            <div class="step-num">3</div>
+            <div>
+              <div class="step-title">Coordinas la entrega</div>
+              <div class="step-desc">Envío a domicilio o retiro en tienda. Pagas al recibir.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="contact-form reveal reveal-d1">
+        <h3>HACER RESERVA</h3>
+        <p>Todos los campos son rápidos de llenar. Te respondemos en &lt;1 hora.</p>
+
+        <div class="fg-row">
+          <div class="fg">
+            <label>Nombre</label>
+            <input type="text" id="c-nombre" placeholder="Tu nombre"/>
+          </div>
+          <div class="fg">
+            <label>Teléfono / WhatsApp</label>
+            <input type="tel" id="c-tel" placeholder="+507 xxxx-xxxx"/>
+          </div>
+        </div>
+        <div class="fg">
+          <label>Prenda que te interesa</label>
+          <select id="c-prenda">
+            <option value="">Selecciona una prenda</option>
+            <option>Trench Coat Oversized — $89</option>
+            <option>Blazer Structured — $72</option>
+            <option>Cargo Pants Wide Leg — $49</option>
+            <option>Knit Sweater Cropped — $54</option>
+            <option>Linen Co-ord Set — $95</option>
+            <option>Leather Biker Jacket — $145</option>
+            <option>Midi Wrap Dress — $60</option>
+            <option>Essential Hoodie — $48</option>
+            <option>Otra (descríbela abajo)</option>
+          </select>
+        </div>
+        <div class="fg-row">
+          <div class="fg">
+            <label>Talla</label>
+            <select id="c-talla">
+              <option value="">Tu talla</option>
+              <option>XS</option>
+              <option>S</option>
+              <option>M</option>
+              <option>L</option>
+              <option>XL</option>
+              <option>XXL</option>
+              <option>No sé / consultar</option>
+            </select>
+          </div>
+          <div class="fg">
+            <label>Color preferido</label>
+            <select id="c-color">
+              <option value="">Seleccionar color</option>
+              <option>Negro</option>
+              <option>Blanco / Off-white</option>
+              <option>Camel / Arena</option>
+              <option>Café / Marrón</option>
+              <option>Verde</option>
+              <option>El de la foto</option>
+              <option>Indiferente</option>
+            </select>
+          </div>
+        </div>
+        <div class="fg">
+          <label>Entrega</label>
+          <select id="c-entrega">
+            <option value="">¿Cómo prefieres recibirla?</option>
+            <option>Envío a domicilio — Panamá</option>
+            <option>Retiro en tienda</option>
+            <option>Aún no lo sé</option>
+          </select>
+        </div>
+        <div class="fg">
+          <label>Mensaje (opcional)</label>
+          <textarea id="c-mensaje" placeholder="¿Alguna pregunta sobre tallas, colores o disponibilidad?"></textarea>
+        </div>
+        <button class="btn-wa" onclick="reservarWhatsApp()">
+          <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+          </svg>
+          Enviar Reserva por WhatsApp
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── NEWSLETTER ─── -->
+  <div class="newsletter">
+    <div class="newsletter-eyebrow">Mantente al día</div>
+    <h2>NUEVOS ARRIVALS<br>CADA SEMANA</h2>
+    <p>Suscríbete y sé el primero en ver las nuevas prendas antes que nadie.</p>
+    <div class="newsletter-form">
+      <input type="email" placeholder="tu@email.com"/>
+      <button>Suscribirme</button>
+    </div>
+  </div>
+
+  <!-- ─── FOOTER ─── -->
+  <footer>
+    <div class="footer-grid">
+      <div>
+        <a href="#" class="footer-logo">VØ<span>RN</span></a>
+        <p class="footer-desc">Moda editorial para quienes visten con intención. Colecciones limitadas, telas premium, entrega en Panamá.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Tienda</h4>
+        <ul>
+          <li><a href="#">Nuevos Arrivals</a></li>
+          <li><a href="#">Mujer</a></li>
+          <li><a href="#">Hombre</a></li>
+          <li><a href="#">Accesorios</a></li>
+          <li><a href="#">Sale</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Información</h4>
+        <ul>
+          <li><a href="#">Sobre VØRN</a></li>
+          <li><a href="#">Guía de Tallas</a></li>
+          <li><a href="#">Envíos</a></li>
+          <li><a href="#">Devoluciones</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contacto</h4>
+        <ul>
+          <li><a href="#">+507 6000-0000</a></li>
+          <li><a href="#">hola@vorn.pa</a></li>
+          <li><a href="#">Ciudad de Panamá</a></li>
+          <li><a href="#">Lun–Sáb 9am–7pm</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 VØRN — Todos los derechos reservados</p>
+      <div class="social-row">
+        <a href="#">Instagram</a>
+        <a href="#">TikTok</a>
+        <a href="#">Facebook</a>
+        <a href="#">WhatsApp</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ─── MODAL PRODUCTO ─── -->
+  <div class="modal-overlay" id="modalOverlay" onclick="closeModal(event)">
+    <div class="modal" id="modal">
+      <div class="modal-img">
+        <img id="modalImg" src="" alt=""/>
+      </div>
+      <div class="modal-body">
+        <button class="modal-close" onclick="closeModalDirect()">✕</button>
+        <div class="modal-cat"  id="modalCat"></div>
+        <div class="modal-name" id="modalName"></div>
+        <div class="modal-price" id="modalPrice"></div>
+        <p class="modal-desc"   id="modalDesc"></p>
+        <span class="modal-label">Talla</span>
+        <div class="modal-sizes" id="modalSizes">
+          <button class="size-btn" onclick="selectSize(this)">XS</button>
+          <button class="size-btn" onclick="selectSize(this)">S</button>
+          <button class="size-btn active" onclick="selectSize(this)">M</button>
+          <button class="size-btn" onclick="selectSize(this)">L</button>
+          <button class="size-btn" onclick="selectSize(this)">XL</button>
+        </div>
+        <span class="modal-label">Color</span>
+        <div class="modal-colors" id="modalColors"></div>
+        <button class="btn-reservar" id="btnReservarModal">Reservar por WhatsApp →</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // ── Datos de productos ──
+    const productos = {
+      trench: {
+        cat: 'Abrigos · Unisex',
+        name: 'Trench Coat Oversized',
+        price: '$89.00',
+        desc: 'El trench definitivo. Corte oversize, solapa amplia, cinturón a la cintura y bolsillos profundos. Tela técnica con tratamiento impermeabilizante. Tu aliado para todos los días.',
+        img: 'https://images.unsplash.com/photo-1539109136881-3be0616acf4b?w=700&q=80',
+        colors: ['#C4A882','#2E2E2E','#F4F2EE']
+      },
+      blazer: {
+        cat: 'Blazers · Mujer',
+        name: 'Blazer Structured',
+        price: '$72.00',
+        desc: 'Estructura que manda. Hombros marcados, botonadura doble y forro italiano. Combínalo con jean o pantalón sastre. La prenda que transforma cualquier look.',
+        img: 'https://images.unsplash.com/photo-1509631179647-0177331693ae?w=700&q=80',
+        colors: ['#1A1A1A','#7A6B58']
+      },
+      cargo: {
+        cat: 'Pantalones · Unisex',
+        name: 'Cargo Pants Wide Leg',
+        price: '$49.00',
+        desc: 'Pierna ancha, tiro alto y múltiples bolsillos cargo. Algodón pesado 300gsm, costuras reforzadas. El pantalón más versátil de la colección.',
+        img: 'https://images.unsplash.com/photo-1542272604-787c3835535d?w=700&q=80',
+        colors: ['#4A4A3A','#1A1A1A','#8B7355']
+      },
+      knit: {
+        cat: 'Tejidos · Mujer',
+        name: 'Knit Sweater Cropped',
+        price: '$54.00',
+        desc: 'Tejido acanalado, largo cropped y cuello redondo. Lana merino pura, suave al tacto y reguladora de temperatura. Perfecto con high-waist.',
+        img: 'https://images.unsplash.com/photo-1576566588028-4147f3842f27?w=700&q=80',
+        colors: ['#D4C5B0','#8B4513','#2E4A3E']
+      },
+      linen: {
+        cat: 'Co-ords · Mujer',
+        name: 'Linen Co-ord Set',
+        price: '$95.00',
+        desc: 'Conjunto de lino puro: camisa de botones y pantalón recto. Frescos, ligeros, con caída perfecta. El dúo que hace que todo parezca fácil.',
+        img: 'https://images.unsplash.com/photo-1598522325074-042db73aa4e6?w=700&q=80',
+        colors: ['#E8DDD0','#A0937D']
+      },
+      jacket: {
+        cat: 'Chaquetas · Unisex',
+        name: 'Leather Biker Jacket',
+        price: '$145.00',
+        desc: 'Cuero genuino, forro satinado, cremalleras metálicas y correas en los puños. La chaqueta que dura décadas y mejora con el tiempo. Una inversión, no un gasto.',
+        img: 'https://images.unsplash.com/photo-1551028719-00167b16eac5?w=700&q=80',
+        colors: ['#1A1A1A','#5C3A1E']
+      },
+      dress: {
+        cat: 'Vestidos · Mujer',
+        name: 'Midi Wrap Dress',
+        price: '$60.00',
+        desc: 'Cruzado, midi, con escote en V y manga larga. Viscosa fluida que se mueve con elegancia. El vestido que sirve para todo: brunch, trabajo o cena.',
+        img: 'https://images.unsplash.com/photo-1566206091558-7f218b696731?w=700&q=80',
+        colors: ['#D4A5A5','#2C2C2C','#4A6741']
+      },
+      hoodie: {
+        cat: 'Hoodies · Unisex',
+        name: 'Essential Hoodie',
+        price: '$48.00',
+        desc: 'Algodón 400gsm, interior afelpado, capucha doble capa y bolsillo canguro. Sin logos, sin ruido. Solo la calidad que se siente al primer toque.',
+        img: 'https://images.unsplash.com/photo-1556821840-3a63f15732ce?w=700&q=80',
+        colors: ['#C8C8C8','#1A1A1A','#8B7355']
+      }
+    };
+
+    let productoActual = null;
+    let tallaActual = 'M';
+
+    // ── Abrir modal ──
+    function openModal(id) {
+      const p = productos[id];
+      if (!p) return;
+      productoActual = { id, ...p };
+      tallaActual = 'M';
+
+      document.getElementById('modalImg').src   = p.img;
+      document.getElementById('modalCat').textContent  = p.cat;
+      document.getElementById('modalName').textContent = p.name;
+      document.getElementById('modalPrice').textContent = p.price;
+      document.getElementById('modalDesc').textContent  = p.desc;
+
+      // Colores
+      const colorsEl = document.getElementById('modalColors');
+      colorsEl.innerHTML = '';
+      p.colors.forEach((c, i) => {
+        const btn = document.createElement('button');
+        btn.className = 'modal-color-btn' + (i === 0 ? ' active' : '');
+        btn.style.background = c;
+        btn.onclick = () => {
+          colorsEl.querySelectorAll('.modal-color-btn').forEach(b => b.classList.remove('active'));
+          btn.classList.add('active');
+        };
+        colorsEl.appendChild(btn);
+      });
+
+      // Botón reservar
+      document.getElementById('btnReservarModal').onclick = () => reservarModalWhatsApp(id);
+
+      document.getElementById('modalOverlay').classList.add('open');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeModal(e) {
+      if (e.target === document.getElementById('modalOverlay')) closeModalDirect();
+    }
+    function closeModalDirect() {
+      document.getElementById('modalOverlay').classList.remove('open');
+      document.body.style.overflow = '';
+    }
+
+    function selectSize(btn) {
+      document.querySelectorAll('.size-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      tallaActual = btn.textContent;
+    }
+
+    // ── WhatsApp desde modal ──
+    function reservarModalWhatsApp(id) {
+      const p = productos[id];
+      const colorActivo = document.querySelector('.modal-color-btn.active');
+      const color = colorActivo ? colorActivo.style.background : 'No especificado';
+
+      const texto =
+`¡Hola VØRN! Me interesa reservar esta prenda 🛍
+
+✦ Prenda: ${p.name}
+💰 Precio: ${p.price}
+📏 Talla: ${tallaActual}
+🎨 Color: ${color}
+
+¿Está disponible?`;
+
+      const numero = '50760000000'; // ← Cambia por tu número real
+      window.open(`https://wa.me/${numero}?text=${encodeURIComponent(texto)}`, '_blank');
+    }
+
+    // ── WhatsApp desde formulario ──
+    function reservarWhatsApp() {
+      const nombre   = document.getElementById('c-nombre').value  || 'Sin nombre';
+      const tel      = document.getElementById('c-tel').value     || 'No indicado';
+      const prenda   = document.getElementById('c-prenda').value  || 'No seleccionada';
+      const talla    = document.getElementById('c-talla').value   || 'No indicada';
+      const color    = document.getElementById('c-color').value   || 'No indicado';
+      const entrega  = document.getElementById('c-entrega').value || 'Por confirmar';
+      const mensaje  = document.getElementById('c-mensaje').value || '';
+
+      const texto =
+`¡Hola VØRN! Quiero reservar una prenda 🛍
+
+👤 Nombre: ${nombre}
+📞 Teléfono: ${tel}
+✦ Prenda: ${prenda}
+📏 Talla: ${talla}
+🎨 Color: ${color}
+🚚 Entrega: ${entrega}
+💬 Mensaje: ${mensaje}`;
+
+      const numero = '50760000000'; // ← Cambia por tu número real
+      window.open(`https://wa.me/${numero}?text=${encodeURIComponent(texto)}`, '_blank');
+    }
+
+    // ── Nav scroll ──
+    window.addEventListener('scroll', () => {
+      document.getElementById('navbar').classList.toggle('shadow', window.scrollY > 40);
+    });
+
+    // ── Mobile menu ──
+    function toggleMobile() {
+      document.getElementById('mobileMenu').classList.toggle('open');
+      document.getElementById('mobileOverlay').classList.toggle('open');
+    }
+
+    // ── Scroll reveal ──
+    const revealObs = new IntersectionObserver(entries => {
+      entries.forEach(e => {
+        if (e.isIntersecting) setTimeout(() => e.target.classList.add('visible'), 80);
+      });
+    }, { threshold: 0.1 });
+    document.querySelectorAll('.reveal').forEach(el => revealObs.observe(el));
+
+    // ── Wishlist (corazón) ──
+    document.querySelectorAll('.product-wishlist').forEach(btn => {
+      btn.addEventListener('click', function() {
+        this.textContent = this.textContent === '♡' ? '♥' : '♡';
+        this.style.color = this.textContent === '♥' ? '#D94F3D' : '';
+      });
+    });
+
+    // ── Cerrar modal con ESC ──
+    document.addEventListener('keydown', e => {
+      if (e.key === 'Escape') closeModalDirect();
+    });
+  </script>
+
+</body>
+</html>
